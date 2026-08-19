@@ -1,0 +1,18 @@
+project:
+  name: scmd-data-engineering
+
+paths:
+  raw_data: data/raw
+  processed_data: data/processed
+  sandbox_data: data/sandbox
+
+source:
+  csv_url: ""
+
+storage:
+  provider: local
+  bucket_name: ""
+
+data_quality:
+  required_columns: []
+  allow_nulls: false
